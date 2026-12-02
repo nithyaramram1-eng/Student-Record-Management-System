@@ -127,7 +127,7 @@ def main():
     menu = {"1": add_student, "2": view_students, "3": search_student,
             "4": update_student, "5": delete_student}
     while True:
-        print("\\n=== STUDENT RECORD MANAGEMENT SYSTEM ===")
+        print("\n=== STUDENT RECORD MANAGEMENT SYSTEM ===")
         print("1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit")
         choice = input("Choose: ").strip()
         if choice == "0":
