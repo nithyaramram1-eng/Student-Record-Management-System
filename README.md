@@ -12,7 +12,7 @@ A menu-driven Python application demonstrating CRUD operations (Create, Read, Up
 
 ## Files
 - `main.py` — complete Student Record Management System.
-- `concept_examples.py` — functions, lambda and list-comprehension examples.
+- `concept_examples.py` — functions, lambda and list-comprehension and exception-handling examples.
 - `data/students.csv` and `data/students.json` — data storage.
 - `requirements.txt` — dependency note.
 
