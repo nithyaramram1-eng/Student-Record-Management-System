@@ -39,7 +39,7 @@ Test all operations: add STU101, view records, search STU101, update the course,
 - **List comprehension:** filters remaining records during deletion.
 - **File handling:** `with open(...)` automatically closes files.
 - **CSV/JSON:** records are saved in two structured file formats.
-- **Exception handling:** `try/except` handles invalid input and file/JSON errors.
+- **Exception handling:** `try/except/finally` handles invalid input and file/JSON errors.
 
 ## Virtual environment (optional)
 Create one with:
